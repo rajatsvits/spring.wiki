@@ -105,16 +105,16 @@ e. Global
 
 35. Autowire: It is a great way to reduce wiring up and configuration of code. It's convention our configuration.
 
-36. To autowire our application using a java configuration we simply need to add a component scan to our configuration file using @ComponentScan annotation
+36. To Autowire our application using a java configuration we simply need to add a component scan to our configuration file using @ComponentScan annotation
 
-37: Stereotype annotaions: To fully autowire our appliation. 
+37: Stereotype annotations: To fully autowire our application. 
 
-38. @Component and @Bean are basically the same thing the difference is @bean is at method level whereas @component is at class level.
+38. @Component and @Bean are basically the same things the difference is @bean is at method level whereas @component is at the class level.
 
-39. @Repository: to denoate repository class
+39. @Repository: to denote repository class
 
-40. @Service: It means where we are putting our business logic. It doesn't mean webservice or microservice. 
+40. @Service: It means where we are putting our business logic. It doesn't mean web service or microservice. 
 
-41. @Controller: This is where are creating web micro service for our app.
+41. @Controller: This is where are creating a web microservice for our app.
 
 42. 
